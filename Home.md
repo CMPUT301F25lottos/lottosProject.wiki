@@ -22,10 +22,9 @@
 - [team.txt](https://github.com/CMPUT301F25lottos/lottosProject/blob/main/doc/team.txt)
 
 ### Part 2  
-- Product Backlog — list of all user stories  
-- Addressing Feedback — response to instructor feedback  
+- [Product Backlog — list of all user stories](https://github.com/CMPUT301F25lottos/lottosProject/wiki/Part-2:-Product-Backlog)  
 - Kanban Board — visual project tracking  
-- Storyboard — initial UX sketches  
-- CRC Cards — class responsibilities and collaborations 
+- [Storyboard — initial UX sketches](https://github.com/CMPUT301F25lottos/lottosProject/wiki/Part-2:-User-Interface-Storyboard)
+- [CRC Cards — class responsibilities and collaborations](https://github.com/CMPUT301F25lottos/lottosProject/wiki/Part-2:-CRC-Cards) 
 
 
