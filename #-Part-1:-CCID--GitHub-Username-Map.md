@@ -1,5 +1,3 @@
-# Part 1: CCID → GitHub Username Map
-
 | CCID | GitHub Username |
 |------|------------------|
 | chenan1 | chenan1|
