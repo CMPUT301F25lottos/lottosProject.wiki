@@ -23,7 +23,7 @@
 
 ### Part 2  
 - [Product Backlog — list of all user stories](https://github.com/CMPUT301F25lottos/lottosProject/wiki/Part-2:-Product-Backlog)  
-- Kanban Board — visual project tracking  
+- [Kanban Board — visual project tracking](https://github.com/orgs/CMPUT301F25lottos/projects/2/views/1)  
 - [Storyboard — initial UX sketches](https://github.com/CMPUT301F25lottos/lottosProject/wiki/Part-2:-User-Interface-Storyboard)
 - [CRC Cards — class responsibilities and collaborations](https://github.com/CMPUT301F25lottos/lottosProject/wiki/Part-2:-CRC-Cards) 
 
