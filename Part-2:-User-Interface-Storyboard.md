@@ -1,6 +1,6 @@
 App Screens Info:
 
-<img width="1255" height="779" alt="Screen Info" src="https://github.com/user-attachments/assets/216ca695-64e6-408d-b255-d5e6e7f35560" />
+<img width="627" height="389" alt="Screen Info" src="https://github.com/user-attachments/assets/216ca695-64e6-408d-b255-d5e6e7f35560" />
 
 
 Entrant User Flowchart:
