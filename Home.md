@@ -1,8 +1,10 @@
 # Welcome to the *Lottos* Wiki
 
-## Project Overview
-
+Project Overview
 ---
+We are developing an Event Lottery System application to streamline tracking of participants for events with limited capacity. 
+
+[Project Problem Description](https://ualberta-cmput301.github.io/projects/project_problem_descr.html)
 
 ## Members
 
