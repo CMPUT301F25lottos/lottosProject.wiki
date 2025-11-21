@@ -1,7 +1,3 @@
-# CMPUT 301 Project — Meeting Minutes
-
----
-
 ## 31 October
 
 **Attendees:** 
