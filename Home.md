@@ -13,12 +13,14 @@ We are developing an Event Lottery System application to streamline tracking of 
 | chenan1 | chenan1|
 | driyasat | duariy|
 | jaytegan | JayteganSinghSawhney |
-| slyseng1 | slyseng1 |
-| yelias | Cwirl |
 | yuntian5 | yuntian5 |
+| yelias | Cwirl |
+
+Previous Member: slyseng1
+
 ---
 
-## Project Milestones & Artifacts
+## Project Milestones
 
 ### Part 1  
 - [team.txt](https://github.com/CMPUT301F25lottos/lottosProject/blob/main/doc/team.txt)
