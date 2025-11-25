@@ -107,7 +107,7 @@
 * Able to complete the estimated user stories planned
 * Need better planning, structure and communication between members
 * Every member needs to put in equal amounts of work, no two members should be doing everything like in this sprint
-* User stories successfully completed: 27
+* User stories successfully completed: 20
 
 
 
