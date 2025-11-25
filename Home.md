@@ -26,9 +26,23 @@ Previous Member: slyseng1
 - [team.txt](https://github.com/CMPUT301F25lottos/lottosProject/blob/main/doc/team.txt)
 
 ### Part 2  
-- [Product Backlog — list of all user stories](https://github.com/CMPUT301F25lottos/lottosProject/wiki/Part-2:-Product-Backlog)  
-- [Kanban Board — visual project tracking](https://github.com/orgs/CMPUT301F25lottos/projects/2/views/1)  
-- [Storyboard — initial UX sketches](https://github.com/CMPUT301F25lottos/lottosProject/wiki/Part-2:-User-Interface-Storyboard)
-- [CRC Cards — class responsibilities and collaborations](https://github.com/CMPUT301F25lottos/lottosProject/wiki/Part-2:-CRC-Cards) 
+- [**Product Backlog** — List of all user stories](https://github.com/CMPUT301F25lottos/lottosProject/wiki/Part-2:-Product-Backlog)  
+- [**Kanban Board** — Visual project tracking](https://github.com/orgs/CMPUT301F25lottos/projects/2/views/1)  
+- [**Storyboard** — Initial UX sketches](https://github.com/CMPUT301F25lottos/lottosProject/wiki/Part-2:-User-Interface-Storyboard)
+- [**CRC Cards** — Class responsibilities and collaborations](https://github.com/CMPUT301F25lottos/lottosProject/wiki/Part-2:-CRC-Cards) 
 
+### Part 3
+- [**Halfway Sprint:** Planning workflow before deadline](https://github.com/CMPUT301F25lottos/lottosProject/wiki/Part-3:-Halfway-Checkpoint-Sprint)
+- [**Kanban Board:** — Visual project tracking](https://github.com/orgs/CMPUT301F25lottos/projects/2/views/1)
+- [**Kanban Table:** — Visual project tracking](https://github.com/orgs/CMPUT301F25lottos/projects/2/views/7)
+- [**Kanban Roadmap:** — Visual project tracking](https://github.com/orgs/CMPUT301F25lottos/projects/2/views/4)
+- [**Storyboard** — Updated UI ](https://github.com/CMPUT301F25lottos/lottosProject/wiki/Part-3:-User-flow-and-Storyboard)
+- [**UML** — Object oriented class design](https://github.com/CMPUT301F25lottos/lottosProject/wiki/Part-3:-UML)
 
+### Part 4
+- [**Final Sprint:** Planning workflow before deadline](https://github.com/CMPUT301F25lottos/lottosProject/wiki/Part-4:-Final-Checkpoint-Sprint)
+- [**Kanban Board** — Visual project tracking](https://github.com/orgs/CMPUT301F25lottos/projects/2/views/1)  
+- [**Kanban Table:** — Visual project tracking](https://github.com/orgs/CMPUT301F25lottos/projects/2/views/7)
+- [**Kanban Roadmap:** — Visual project tracking](https://github.com/orgs/CMPUT301F25lottos/projects/2/views/4)
+- [**Storyboard** — Updated UI ](https://github.com/CMPUT301F25lottos/lottosProject/wiki/Part-4:-User-flow-and-Storyboard)
+- [**UML** — Object oriented class design](https://github.com/CMPUT301F25lottos/lottosProject/wiki/Part-4:-UML)
