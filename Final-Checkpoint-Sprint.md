@@ -71,7 +71,7 @@ Address TA feedback and make changes accordingly
 
 ## 3. Intermediate Sprint Review (Week Midpoint)
 
-**Date:** 4th November 2025
+**Date:** 27th November 2025
 
 ### Progress Summary
 
