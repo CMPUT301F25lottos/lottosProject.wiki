@@ -129,10 +129,10 @@
 ---
 
 ### **Tasks Assigned**  
-- **Dua**: Event creation and storage
-- **Eloise**: Event Signup for users, Notifications
-- **JT**: 
-- **Sydney**: Event creation and storage
+- **Dua**: User joining/leaving for events
+- **Eloise**: Event creation and storage, Notifications
+- **JT**: Event creation and storage
+- **Sydney**: User signup and login
 - **Yousef**:  
 - **Yuntian**:  Making the lottery system
 
@@ -241,6 +241,43 @@
 - **Yousef**: 
 - **Yuntian**:  Implement auto device login, then barcode scanning
 
+
+</details>
+
+—
+
+<details>
+<summary>28 November 2025</summary>
+
+### **Attendance**  
+- [x] Dua  
+- [x] Eloise  
+- [x] JT  
+- [x ] Yousef  
+- [ ] Yuntian  
+
+---
+
+### **Updates**  
+- Eloise and JT done with their user stories
+- Dua and Yousef halfway through theirs
+- No updates from Yuntian
+---
+
+### **Discussion**  
+-  Get all the user stories done by Sunday
+- Work on documentation on Monday
+- Get an update on Yuntian’s progress, reassign user stories if he is not able to handle them
+- Clarification between members about some admin features implementation
+
+---
+
+### **Tasks Assigned**  
+- **Dua**: Finish user stories, work on UML
+- **Eloise**: Change/fix UI, work on making CRC cards 
+- **JT**: Work on writing unit/intent tests, Work on making javadocs
+- **Yousef**: Finish user stories
+- **Yuntian**:  Finish user stories
 
 </details>
 
