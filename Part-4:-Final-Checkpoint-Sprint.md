@@ -74,8 +74,15 @@ Address TA feedback and make changes accordingly
 **Date:** 27th November 2025
 
 ### Progress Summary
+* Eloise and JT done with their user stories
+* Dua and Yousef halfway through theirs
+* No updates from Yuntian
+
 
 ### Next Steps
+* Get all the user stories done by Sunday
+* Work on documentation on Monday
+* Get an update on Yuntian’s progress, reassign user stories if he is not able to handle them
 
 
 ### User Stories Planned
