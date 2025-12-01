@@ -1,6 +1,0 @@
-<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-6b034b84-7fff-58d5-7377-aa798bd221be"><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Account</span></p><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">-&nbsp; EditProfileScreen</span></p><div dir="ltr" style="margin-left:0pt;" align="left">
-Responsibilities | Collaborators
--- | --
-Display current user profile informationAllow user to edit name, email, and phone number (not username) | Firebase
-
-</div></b>
