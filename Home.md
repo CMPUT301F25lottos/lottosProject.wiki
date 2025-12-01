@@ -46,5 +46,6 @@ Previous Member: slyseng1
 - [**Kanban Roadmap:** — Visual project tracking](https://github.com/orgs/CMPUT301F25lottos/projects/2/views/4)
 - [**Storyboard** — Updated UI ](https://github.com/CMPUT301F25lottos/lottosProject/wiki/Part-4:-User-flow-and-Storyboard)
 - [**UML** — Object oriented class design](https://github.com/CMPUT301F25lottos/lottosProject/wiki/Part-4:-UML)
+- [**CRC Card**] (https://github.com/CMPUT301F25lottos/lottosProject/wiki/Part-4:-CRC-Card)
 
 ### [Project Meeting Minutes](https://github.com/CMPUT301F25lottos/lottosProject/wiki/Project-Meetings-Minutes)
