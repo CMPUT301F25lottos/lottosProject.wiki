@@ -92,6 +92,7 @@ Address TA feedback and make changes accordingly
 **Review of Sprint:**
 * Overall very good, we were able to implement almost all user stories
 * Failed to properly implement geolocation
+* Weren't able to generate the javadocs html files due to some android studio issue
 * Waiting for review from TA
 
 
