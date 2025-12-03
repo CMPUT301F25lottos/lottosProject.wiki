@@ -85,25 +85,14 @@ Address TA feedback and make changes accordingly
 * Get an update on Yuntian’s progress, reassign user stories if he is not able to handle them
 
 
-### User Stories Planned
-
-#### Dua
-
-#### Eloise
-
-#### JT
-
-#### Yuntian
-
-#### Yousef
-
-
 ## 4. Sprint Completion Review (Week End)
 
 **Date:**  1st December 2025
 
 **Review of Sprint:**
-
+* Overall very good, we were able to implement almost all user stories
+* Failed to properly implement geolocation
+* Waiting for review from TA
 
 
 
